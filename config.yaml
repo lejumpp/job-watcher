@@ -82,6 +82,10 @@ companies:
     url: https://www.mycbgroup.com/careers#apply
     js: false
 
+  - name: Alessa
+  url: https://alessa.com/careers/
+  js: false
+
 # ===================== Alerts =====================
 # On GitHub Actions, DON'T put these here (the repo is public).
 # Add them as repository secrets instead: NTFY_TOPIC, EMAIL_FROM,
