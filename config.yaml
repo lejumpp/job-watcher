@@ -83,8 +83,8 @@ companies:
     js: false
 
   - name: Alessa
-  url: https://alessa.com/careers/
-  js: false
+    url: https://alessa.com/careers/
+    js: false
 
 # ===================== Alerts =====================
 # On GitHub Actions, DON'T put these here (the repo is public).
