@@ -85,6 +85,11 @@ companies:
   - name: Alessa
     url: https://alessa.com/careers/
     js: false
+    
+  - name: CaribbeanJobs
+    url: https://www.caribbeanjobs.com/ShowResults.aspx?Keywords=&autosuggestEndpoint=%2Fautosuggest&Location=123&Category=3&Recruiter=Company&btnSubmit=Search
+    js: false
+    
 
 # ===================== Alerts =====================
 # On GitHub Actions, DON'T put these here (the repo is public).
